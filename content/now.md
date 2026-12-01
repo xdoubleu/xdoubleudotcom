@@ -10,7 +10,7 @@ Now is a concept I have seen on a couple of other blogs and is inspired on [now]
 
 ### day job
 
-I'm currently employed as a Software Engineer at a company (more about this and previous professional experiences on [my LinkedIn](https://www.linkedin.com/in/xdoubleu/)).
+I work as a software engineer at a product company in Belgium (more about this and previous professional experiences on [my LinkedIn](https://www.linkedin.com/in/xdoubleu/)).
 
 ### spare time
 
@@ -20,7 +20,7 @@ In my spare time I'm quite a busy bee. I'll try to list most of my busy keeping 
 
 I love music, in so many ways. The social aspects, the artifacts produced by artists of almost every genre.
 Besides listening to music, I'm trying to get into mixing music but will need a lot of practice.
-Next to this, I used to organize some local music events in Belgium.
+Next to this, I used to organize some local music events.
 
 #### workshops
 
@@ -34,6 +34,3 @@ Currently my main focus is my [tools.xdoubleu.com](https://github.com/xdoubleu/t
 #### reading & gaming
 
 I'm trying to clear out my backlog, but due to lack of time this is a struggle.
-You can track my backlogs yourself:
-- [Books](https://tools.xdoubleu.com/dashboard/reading/r-0FM8aRn3yTpy-UUqwczRgdo3JsiCQMYB_eXL2-8JY)
-- [Games](https://tools.xdoubleu.com/dashboard/games/mMeBipBCrLixwguu7Ad1R-qAzEAYvEmeSBukVNGb3sc)
